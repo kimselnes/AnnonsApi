@@ -127,7 +127,7 @@ namespace AnnonsApi.Controllers
             // använder vi null-coalescing operatorn
             // för att behålla befintliga värden om de inte uppdateras.
             // :D
-            existingAd.Title = updateAd.Title;
+            existingAd.Title = updateAd.Title!;
             existingAd.Description = updateAd.Description ?? existingAd.Description;
             existingAd.Price = updateAd.Price ?? existingAd.Price;
 
