@@ -1,7 +1,6 @@
 ﻿using AnnonsApi.Data;
 using AnnonsApi.Entities;
 using AnnonsApi.Models;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
